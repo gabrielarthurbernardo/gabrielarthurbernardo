@@ -1,140 +1,109 @@
-&#x20;\<div align="center">
+ <div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=11111B&height=180&section=header&text=ARTHUR%20GABRIEL&fontSize=40&fontColor=E6E0F0&fontAlignY=43&desc=IT%20STUDENT%20%C2%B7%20CREATIVE%20ENTHUSIAST&descSize=11&descAlignY=68&descColor=A6A0B5](https://capsule-render.vercel.app/api?type=rect\&color=11111B\&height=180\&section=header\&text=ARTHUR%20GABRIEL\&fontSize=40\&fontColor=E6E0F0\&fontAlignY=43\&desc=IT%20STUDENT%20%C2%B7%20CREATIVE%20ENTHUSIAST\&descSize=11\&descAlignY=68\&descColor=A6A0B5)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=11111B&height=160&section=header&text=ARTHUR%20GABRIEL&fontSize=38&fontColor=E6E0F0&fontAlignY=42&desc=INFORMATION%20TECHNOLOGY%20STUDENT&descSize=11&descAlignY=67&descColor=A6A0B5" width="100%" />
 
-\<br>
+<br>
 
-**Hi, I'm Arthur!**
+**Hi, I'm Arthur.**
 
-Information Technology student at National University Clark.
+IT student at National University Clark, interested in technology, design, and creative projects.
 
-Interested in development, design, hardware, and pretty much anything tech-related.
+<a href="https://github.com/gabrielarthurbernardo">GitHub</a> · <a href="https://www.instagram.com/arthur.staribu/">Instagram</a> · <a href="https://www.tiktok.com/@star.shinichii">TikTok</a>
 
-\<br>
-
-\<a href="[https://github.com/gabrielarthurbernardo](https://github.com/gabrielarthurbernardo)">GitHub\</a> ·
-\<a href="[https://www.instagram.com/arthur.staribu/](https://www.instagram.com/arthur.staribu/)">Instagram\</a> ·
-\<a href="[https://www.tiktok.com/@star.shinichii](https://www.tiktok.com/@star.shinichii)">TikTok\</a>
-
-\<br>\<br>
-
-\<img src="[https://komarev.com/ghpvc/?username=gabrielarthurbernardo&style=flat-square&color=81749F&label=VISITORS](https://komarev.com/ghpvc/?username=gabrielarthurbernardo\&style=flat-square\&color=81749F\&label=VISITORS)" />
-
-\</div>
+</div>
 
 ---
 
 ### About
 
-I'm Arthur Gabriel P. Bernardo, an IT student who enjoys both the technical and creative sides of technology.
+I'm Arthur Gabriel P. Bernardo. I enjoy coding, graphic design, video editing, PC building, and gaming.
 
-I spend my time coding, designing, editing videos, building PCs, and playing games. I'm still exploring different areas of IT and learning new things along the way.
+Currently exploring different areas of IT, learning new technologies, and working on personal and academic projects.
 
-### Interests
-
-| Area           | What I enjoy                              |
-| :------------- | :---------------------------------------- |
-| Development    | Programming, websites, and applications   |
-| Graphic Design | Layouts, digital art, and visual design   |
-| UI/UX          | Figma and interface design                |
-| Hardware       | PC building, upgrades, and optimization   |
-| Video Editing  | Editing, transitions, and motion graphics |
-| Gaming         | Valorant, Minecraft, and livestreaming    |
-
-### Technologies & Tools
+### Tech Stack
 
 **Development**
 
-\<img src="[https://skillicons.dev/icons?i=java,html,css,js&theme=dark](https://skillicons.dev/icons?i=java,html,css,js\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=java,html,css,js&theme=dark" />
 
 **Design & Creative**
 
-\<img src="[https://skillicons.dev/icons?i=figma,ps,ai,ae,pr&theme=dark](https://skillicons.dev/icons?i=figma,ps,ai,ae,pr\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=figma,ps,ai,ae,pr&theme=dark" />
 
-**Other Tools**
+**Tools**
 
-\<img src="[https://skillicons.dev/icons?i=github,vscode,idea,windows,obs&theme=dark](https://skillicons.dev/icons?i=github,vscode,idea,windows,obs\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=github,vscode,idea,windows,obs&theme=dark" />
+
+### Interests
+
+- Programming and web development
+- Graphic design and UI/UX
+- PC building and hardware
+- Video editing and livestreaming
+- Gaming: Valorant and Minecraft
+- Swimming, mechanical keyboards, and Chiikawa
 
 ### My Setup
 
-\<details>
-\<summary>\<b>Desktop Specifications\</b>\</summary>
+<details>
+<summary><b>Desktop Specifications</b></summary>
 
-\<br>
-
-| Component   | Details                 |
-| :---------- | :---------------------- |
-| Processor   | Intel Core i5-10400F    |
-| Graphics    | NVIDIA GTX 1660 6GB     |
-| Memory      | 32GB DDR4 2666MHz       |
+| Component | Model |
+|:--|:--|
+| CPU | Intel Core i5-10400F |
+| GPU | NVIDIA GTX 1660 6GB |
+| RAM | 32GB DDR4 2666MHz |
 | Motherboard | ASUS PRIME B460M-A R2.0 |
-| Storage     | Samsung 870 QVO 1TB     |
-| Storage     | Kingston A400 480GB     |
-| Monitor     | Koorui 200Hz            |
+| Storage | Samsung 870 QVO 1TB |
+| Storage | Kingston A400 480GB |
+| Monitor | Koorui 200Hz |
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<b>Peripherals\</b>\</summary>
+<details>
+<summary><b>Peripherals & Software</b></summary>
 
-\<br>
+**Peripherals**
 
-| Device   | Model          |
-| :------- | :------------- |
-| Mouse    | VXE R1         |
-| Mousepad | ParaControl XL |
-| Keyboard | MADLION60HE    |
-| Webcam   | EMEET C60E     |
+- Mouse: VXE R1
+- Mousepad: ParaControl XL
+- Keyboard: MADLION60HE
+- Webcam: EMEET C60E
 
-\</details>
-
-\<details> \<summary>\<b>Software\</b>\</summary>
-
-\<br>
+**Software**
 
 - Visual Studio Code
 - IntelliJ IDEA
-- Adobe Photoshop
-- Adobe Illustrator
-- Adobe Premiere Pro
-- Adobe After Effects
+- Photoshop, Illustrator, Premiere Pro, After Effects
 - OBS Studio
 - Figma
 
-\</details>
-
-### Beyond the Screen
-
-Outside of IT, I enjoy swimming, gaming, graphic design, video editing, and livestreaming.
-
-I'm also into mechanical keyboards, PC hardware, and collecting Chiikawa stuff.
+</details>
 
 ### Academic Projects
 
 **ITE-102 · National University Clark**
 
-A collection of my programming laboratory exercises and activities.
+Programming laboratory exercises and activities.
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/gabrielarthurbernardo/ITE-102/tree/main/Lab%20Exercises](https://github.com/gabrielarthurbernardo/ITE-102/tree/main/Lab%20Exercises)">
-\<img src="[https://img.shields.io/badge/VIEW%20LAB%20EXERCISES-252535?style=flat-square&logo=github&logoColor=E6E0F0&labelColor=11111B](https://img.shields.io/badge/VIEW%20LAB%20EXERCISES-252535?style=flat-square\&logo=github\&logoColor=E6E0F0\&labelColor=11111B)" />
-\</a>
+<a href="https://github.com/gabrielarthurbernardo/ITE-102/tree/main/Lab%20Exercises">
+<img src="https://img.shields.io/badge/VIEW%20LAB%20EXERCISES-252535?style=flat-square&logo=github&logoColor=E6E0F0" />
+</a>
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
-**Thanks for stopping by!**
+Thanks for visiting!
 
-\<sub>Still learning, still creating, still figuring things out.\</sub>
+<sub>Still learning, still creating.</sub>
 
-\<br>
+<br><br>
 
-\<sub>Made with 4 hours of migraine.\</sub>
+<sub>© 2026 Arthur Gabriel P. Bernardo</sub>
 
-© 2026 Arthur Gabriel P. Bernardo
-
-\</div>
+</div>
