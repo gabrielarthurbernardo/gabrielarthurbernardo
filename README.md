@@ -28,7 +28,7 @@ Currently exploring different areas of IT, learning new technologies, and workin
 
 **Design & Creative**
 
-<img src="https://skillicons.dev/icons?i=figma,ps,ai,ae,pr, davinci,lightroom&theme=dark" />
+<img src="https://skillicons.dev/icons?i=figma,ps,ai,ae,pr,davinci,lightroom&theme=dark" />
 
 **Tools**
 
